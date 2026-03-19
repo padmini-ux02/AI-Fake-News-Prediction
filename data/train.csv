@@ -1,0 +1,9 @@
+id,text,image_name,label
+1,New medical breakthrough cures major diseases in early trials.,doc_real.jpg,0
+2,Alien spaceships spotted landing in central park yesterday!,alien_fake.jpg,1
+3,Global economy shows signs of recovery after pandemic slump.,economy_real.jpg,0
+4,"Drinking bleach cures all viruses, internet doctor claims.",bleach_fake.jpg,1
+5,Local team wins the national championship after a tough season.,team_real.jpg,0
+6,Earth is proven to be flat by new social media influencers.,flat_fake.jpg,1
+7,New renewable energy source discovered in the deep ocean.,energy_real.jpg,0
+8,"Dinosaurs still live in an underground world, scientists say.",dino_fake.jpg,1
